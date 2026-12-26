@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use HBHMM in your research, please cite our paper."
+title: "Hierarchical Bayesian Hidden Markov Modeling for Cross-Site Major Depressive Disorder Identification"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Qiqi
+    affiliation: "Lanzhou University; Shenzhen MSU-BIT University"
+  - family-names: Liang
+    given-names: Feng
+    affiliation: "Shenzhen MSU-BIT University"
+  - family-names: Zeng
+    given-names: Runhao
+    affiliation: "Shenzhen MSU-BIT University"
+  - family-names: Wang
+    given-names: Wei
+    affiliation: "Macao Polytechnic University"
+  - family-names: Hu
+    given-names: Xiping
+    affiliation: "Shenzhen MSU-BIT University"
+license: MIT
+keywords:
+  - hidden Markov model
+  - hierarchical Bayesian modeling
+  - resting-state fMRI
+  - major depressive disorder
+  - multisite neuroimaging
+  - Riemannian tangent space

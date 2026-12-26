@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+conda_env/
+
+# Neuroimaging datasets & binary caches (never commit raw clinical derivatives)
+data/
+datasets/
+outputs/
+results/
+reruns/
+cache/
+*.npy
+*.npz
+*.mat
+*.pt
+*.pth
+*.joblib
+
+# Logs & OS artifacts
+_logs/
+*.log
+.DS_Store
+Thumbs.db
+.run.lock
+*.tmp
