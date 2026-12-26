@@ -12,9 +12,9 @@ Official PyTorch/Pyro implementation of **"Hierarchical Bayesian Hidden Markov M
 Scanner hardware and acquisition-protocol differences across hospitals challenge conventional single-level hidden Markov models (HMMs) in multisite resting-state fMRI (rs-fMRI): complete pooling conflates shared brain states with site shifts, whereas separate per-site fitting produces noisy, unaligned states that cannot transfer directly to unseen hospitals.
 
 **HBHMM** provides a unified hierarchical probabilistic and geometric framework for cross-site brain-state modeling and major depressive disorder (MDD) identification:
-- **Hierarchical Partial Pooling**: Anchors site-specific transition logits and regional emission means to a shared population brain-state template $\Theta_0 = \{\boldsymbol{\pi}_0, \mathbf{A}_0, \boldsymbol{\mu}_0, \boldsymbol{\sigma}\}$ via non-centered Gaussian random effects and state-dependent exponential shrinkage priors ($\tau_{A,k}, \tau_{\mu,k}$).
+- **Hierarchical Partial Pooling**: Anchors site-specific transition logits and regional emission means to a shared population brain-state template $\Theta _ 0$ ($\boldsymbol{\pi} _ 0$, $\mathbf{A} _ 0$, $\boldsymbol{\mu} _ 0$, and $\boldsymbol{\sigma}$) via non-centered Gaussian random effects and state-dependent exponential shrinkage priors ($\tau _ {A,k}$ and $\tau _ {\mu,k}$).
 - **Exact State Marginalization & Variational Inference**: Marginalizes out discrete latent state sequences exactly via the log-domain forward algorithm during stochastic variational inference.
-- **Zero-Offset Shared-Reference Decoding**: Evaluates posterior state responsibilities $\boldsymbol{\Gamma}_i$ directly under $\Theta_0$ ($\mathbf{u} = \mathbf{0}$), maintaining consistent state correspondence across training and unseen sites without retraining.
+- **Zero-Offset Shared-Reference Decoding**: Evaluates posterior state responsibilities $\boldsymbol{\Gamma} _ i$ directly under $\Theta _ 0$ ($\mathbf{u} = \mathbf{0}$), maintaining consistent state correspondence across training and unseen sites without retraining.
 - **State-Conditioned Riemannian Representation**: Maps aligned state posteriors back onto 90-ROI anatomical BOLD sequences with Kish effective-sample-size moment shrinkage and site-balanced Riemannian tangent-space projection for cross-site diagnosis.
 
 ---
@@ -47,7 +47,7 @@ HBHMM_GitHub_Release/
 
 No clinical neuroimaging data are distributed in this repository. Experiments in the paper use de-identified regional BOLD time series from the **90 cerebral regions of the AAL90 atlas** across two public multisite rs-fMRI cohorts:
 
-1. **REST-meta-MDD Consortium** (7 sites, $N = 1{,}222$): [http://rfmri.org/REST-meta-MDD](http://rfmri.org/REST-meta-MDD)
+1. **REST-meta-MDD Consortium** (7 sites, $N = 1222$): [http://rfmri.org/REST-meta-MDD](http://rfmri.org/REST-meta-MDD)
 2. **SRPBS Multi-disorder MRI Dataset** (6 sites, $N = 853$): [https://bicr-resource.atr.jp/srpbsopen/](https://bicr-resource.atr.jp/srpbsopen/)
 
 ### Input Format
