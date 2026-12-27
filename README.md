@@ -140,15 +140,6 @@ python scripts/run_synthetic_recovery.py \
 
 ---
 
-## Citation
-
-```bibtex
-@article{zhao2026hbhmm,
-  author  = {Zhao, Qiqi and Liang, Feng and Zeng, Runhao and Wang, Wei and Hu, Xiping},
-  title   = {Hierarchical {Bayesian} Hidden {Markov} Modeling for Cross-Site Major Depressive Disorder Identification},
-  year    = {2026}
-}
-```
 
 ## License
 
