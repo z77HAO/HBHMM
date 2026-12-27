@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](requirements.txt)
 
-Official PyTorch/Pyro implementation of **"Hierarchical Bayesian Hidden Markov Modeling for Cross-Site Major Depressive Disorder Identification"** (*IEEE Transactions on Neural Systems and Rehabilitation Engineering*).
+Official PyTorch/Pyro implementation of **"Hierarchical Bayesian Hidden Markov Modeling for Cross-Site Major Depressive Disorder Identification"**.
 
 ---
 
